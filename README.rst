@@ -25,6 +25,12 @@ A scikit-learn compatible neural network library that wraps PyTorch.
     :alt: Powered by
     :target: https://github.com/ottogroup/
 
+==============
+Project status
+==============
+
+This repository is in a low development stage. This means it will be maintained in the future and some features may be added on occasion, but overall, feature development has stopped.
+
 =========
 Resources
 =========
@@ -233,10 +239,10 @@ instructions for PyTorch, visit the `PyTorch website
 <http://pytorch.org/>`__. skorch officially supports the last four
 minor PyTorch versions, which currently are:
 
-- 2.11.0
 - 2.12.1
 - 2.13.0
-- 2.14.0
+- 2.14.1
+- 2.15.0
 
 However, that doesn't mean that older versions don't work, just that
 they aren't tested. Since skorch mostly relies on the stable part of
